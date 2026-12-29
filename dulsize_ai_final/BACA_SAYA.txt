@@ -1,0 +1,8 @@
+CARA MEMBUKA DULSIZE AI (Windows)
+
+1. Ekstrak dulu file ZIP ini (klik kanan > Extract All).
+2. Pastikan Python 3.11 atau lebih baru sudah terpasang.
+3. Buka folder dulsize_ai, klik dua kali JALANKAN.bat.
+4. Tunggu sampai browser terbuka (pertama kali butuh internet dan beberapa menit).
+
+Jika browser tidak terbuka, ketik http://127.0.0.1:5000

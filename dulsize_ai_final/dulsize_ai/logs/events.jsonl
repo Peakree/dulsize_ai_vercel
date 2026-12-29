@@ -1,0 +1,6 @@
+{"event_id": "6ff11881861c40fbb15db93ea9ce9ea6", "timestamp": "2026-12-28T14:31:21", "status": "ok", "latency_ms": 81.4, "brand": "lokal", "x": {"weight": 55.0, "age": 21.0, "height": 155.0}, "size": "S", "level": "Rendah"}
+{"event_id": "ef1a6dc730b547d4be44b26d3f90329f", "timestamp": "2026-12-28T14:31:21", "status": "ok", "latency_ms": 80.6, "brand": "lokal", "x": {"weight": 55.0, "age": 21.0, "height": 155.0}, "size": "S", "level": "Rendah"}
+{"event_id": "b56428ec8f034ac1a374e56b6b773052", "timestamp": "2026-12-28T14:31:21", "status": "ok", "latency_ms": 83.2, "brand": "luar", "x": {"weight": 55.0, "age": 21.0, "height": 155.0}, "size": "S", "level": "Rendah"}
+{"event_id": "61c7247ce7a14b2cab4d7fff77bdbe77", "timestamp": "2026-12-28T14:31:58", "status": "ok", "latency_ms": 6.6, "brand": "luar", "x": {"weight": 55.0, "age": 21.0, "height": 155.0}, "size": "S", "level": "Rendah"}
+{"event_id": "d87bb1b9475647e0b584228bd29e1a93", "timestamp": "2026-12-28T14:31:58", "status": "ok", "latency_ms": 11.5, "brand": "lokal", "x": {"weight": 55.0, "age": 21.0, "height": 155.0}, "size": "S", "level": "Rendah"}
+{"event_id": "b3c611c349274fb084ab54c8675942db", "timestamp": "2026-12-28T14:31:58", "status": "ok", "latency_ms": 15.1, "brand": "luar", "x": {"weight": 55.0, "age": 21.0, "height": 155.0}, "size": "S", "level": "Rendah"}

@@ -1,0 +1,18 @@
+# docker compose up --build            -> https://localhost
+# docker compose up --scale app=4      -> tambah replika (NFR-04, layanan stateless)
+services:
+  app:
+    build: .
+    restart: always
+    deploy:
+      replicas: 2
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+  proxy:
+    image: caddy:2
+    restart: always
+    ports:
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro

@@ -1,0 +1,4 @@
+{
+  "lokal": {"nama": "Baju Lokal", "potongan": "acuan", "minimal_di_bawah_lokal": 0, "arah_alternatif": "naik"},
+  "luar":  {"nama": "Baju Luar",  "potongan": "lebih besar dari lokal", "minimal_di_bawah_lokal": 0, "arah_alternatif": "turun"}
+}
